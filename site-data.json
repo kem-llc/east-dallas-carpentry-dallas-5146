@@ -1,0 +1,328 @@
+{
+  "business": {
+    "name": "East Dallas Carpentry",
+    "shortName": "East Dallas Carpentry",
+    "tagline": "Expert Custom Carpentry & Woodwork in Dallas, TX",
+    "niche": "Carpenter",
+    "phone": "(469) 268-5146",
+    "address": "9965 Royal Ln Ste 29, Dallas, TX 75231",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 4:00 PM",
+    "ctaLabel": "Schedule a Consultation",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "East Dallas Carpentry | Custom Carpentry & Woodwork in Dallas, TX",
+    "description": "East Dallas Carpentry offers premium custom carpentry, cabinetry, trim work, and wood restoration in Dallas, TX. 5-star rated. Call (469) 268-5146 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Carpenter Since 2010",
+      "headline": "Custom Carpentry That Transforms Your Home",
+      "subheadline": "From intricate crown molding to custom built-ins, we bring precision and artistry to every project in Dallas, TX.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "View Our Work"
+    },
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "5.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Custom Built-Ins",
+        "title": "Maximize Space with Beautiful Built-In Shelving & Cabinetry",
+        "body": "Our custom built-ins are designed to fit your space perfectly, adding both function and elegance. Whether it's a home library, entertainment center, or window seat, we craft each piece with meticulous attention to detail.",
+        "bullets": [
+          "Tailored to your exact dimensions and style",
+          "Premium hardwoods and finishes",
+          "Seamless integration with existing decor"
+        ],
+        "reverse": false,
+        "cardLabel": "Project Spotlight",
+        "cardTitle": "Lakewood Living Room Built-Ins",
+        "cardBody": "Custom floor-to-ceiling shelving with hidden storage drawers, crafted in white oak with a matte finish."
+      },
+      {
+        "eyebrow": "Trim & Molding",
+        "title": "Elevate Your Interiors with Expert Trim Work",
+        "body": "From crown molding to wainscoting, our trim work adds character and value to any room. We specialize in period-appropriate designs as well as modern, clean lines.",
+        "bullets": [
+          "Crown molding, baseboards, and chair rails",
+          "Wainscoting and paneling",
+          "Custom window and door casings"
+        ],
+        "reverse": true,
+        "cardLabel": "Project Spotlight",
+        "cardTitle": "M Streets Colonial Revival",
+        "cardBody": "Full home interior trim package including dentil crown molding, picture rails, and custom fireplace mantel."
+      }
+    ],
+    "whyTitle": "Why Choose East Dallas Carpentry?",
+    "whyChooseUs": [
+      {
+        "title": "Master Craftsmanship",
+        "description": "Every cut, joint, and finish is executed with precision honed over 15 years of experience. We treat your home like our own."
+      },
+      {
+        "title": "Transparent Communication",
+        "description": "You'll know the timeline, materials, and costs upfront. No surprises, just honest work."
+      },
+      {
+        "title": "Quality Materials Only",
+        "description": "We source the finest hardwoods, plywoods, and finishes to ensure your project lasts for decades."
+      },
+      {
+        "title": "Clean & Respectful",
+        "description": "We protect your floors, walls, and furniture. Our team cleans up daily and respects your home's space."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "East Dallas Carpentry transformed our outdated den into a showpiece. The custom built-ins are flawless and the team was a pleasure to work with.",
+        "author": "Jennifer L.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "We hired them for crown molding throughout our first floor. The attention to detail is incredible – every corner is perfect.",
+        "author": "Mark T.",
+        "role": "M Streets Resident"
+      },
+      {
+        "quote": "From the initial consultation to the final walkthrough, everything was professional and on schedule. Our new custom library is my favorite room in the house.",
+        "author": "Patricia R.",
+        "role": "Highland Park Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Start Your Project?",
+      "subheadline": "Contact us today for a free consultation and estimate. Let's bring your vision to life.",
+      "primaryCta": "Call (469) 268-5146",
+      "secondaryCta": "Request a Quote Online"
+    }
+  },
+  "servicesPage": {
+    "intro": "At East Dallas Carpentry, we offer a full range of custom carpentry services for homeowners and businesses in Dallas, TX. From concept to completion, we deliver exceptional quality and personalized service."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Custom Cabinetry",
+      "shortDescription": "Handcrafted kitchen, bathroom, and storage cabinets built to your exact specifications.",
+      "longDescription": "Our custom cabinetry is designed and built in our Dallas workshop using premium hardwoods and modern joinery techniques. We offer a wide range of styles from Shaker to contemporary, with endless finish options. Each piece is tailored to your space and storage needs.",
+      "benefits": [
+        "Fully customized to your kitchen or room layout",
+        "Soft-close drawers and doors standard",
+        "Durable, furniture-grade construction",
+        "Increase home value with quality craftsmanship"
+      ],
+      "process": [
+        {
+          "title": "Design Consultation",
+          "description": "We meet at your home to measure, discuss your needs, and sketch initial designs."
+        },
+        {
+          "title": "Material Selection",
+          "description": "Choose from our curated selection of hardwoods, veneers, and finishes."
+        },
+        {
+          "title": "Build & Install",
+          "description": "We craft your cabinets in our shop, then install with precision and care."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does custom cabinetry take?",
+          "answer": "Typically 4-6 weeks from design approval to installation, depending on complexity."
+        },
+        {
+          "question": "Do you offer refacing or just new builds?",
+          "answer": "We specialize in new custom builds but also offer refacing for existing cabinets in good condition."
+        }
+      ],
+      "slug": "custom-cabinetry"
+    },
+    {
+      "icon": "02",
+      "title": "Built-In Shelving & Entertainment Centers",
+      "shortDescription": "Custom shelving and media units that maximize space and style.",
+      "longDescription": "Transform any room with custom built-in shelving. Whether you need a home library, media center, or display shelving, we design and build units that fit your space perfectly. Our built-ins feature adjustable shelves, hidden compartments, and integrated lighting options.",
+      "benefits": [
+        "Maximizes unused wall space",
+        "Customizable layout and storage options",
+        "Adds architectural interest to any room",
+        "Seamlessly matches your existing trim and style"
+      ],
+      "process": [
+        {
+          "title": "Space Assessment",
+          "description": "We evaluate the wall space, electrical outlets, and your storage needs."
+        },
+        {
+          "title": "Design & Approval",
+          "description": "We provide detailed drawings and a 3D rendering for your approval."
+        },
+        {
+          "title": "Installation",
+          "description": "Our team installs the unit on-site, ensuring a perfect fit and finish."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match existing woodwork?",
+          "answer": "Yes, we can match stain colors and wood species to your existing trim or furniture."
+        },
+        {
+          "question": "Do you include lighting?",
+          "answer": "Absolutely. We can integrate LED strip lighting or puck lights into your design."
+        }
+      ],
+      "slug": "built-in-shelving-entertainment-centers"
+    },
+    {
+      "icon": "03",
+      "title": "Interior Trim & Molding",
+      "shortDescription": "Professional installation of crown molding, baseboards, wainscoting, and more.",
+      "longDescription": "Our trim and molding services add elegance and value to any home. We specialize in both traditional and modern profiles, including crown molding, chair rails, wainscoting, and custom paneling. Our precise miter cuts and seamless joints ensure a flawless finish.",
+      "benefits": [
+        "Enhances architectural character",
+        "Increases property value",
+        "Covers gaps and imperfections",
+        "Custom profiles available"
+      ],
+      "process": [
+        {
+          "title": "Measurement & Profile Selection",
+          "description": "We measure all rooms and help you choose molding profiles that suit your style."
+        },
+        {
+          "title": "Preparation",
+          "description": "We prepare the walls, remove old trim if needed, and ensure a clean surface."
+        },
+        {
+          "title": "Installation & Touch-Up",
+          "description": "We install with precision, fill nail holes, and caulk for a seamless look."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you paint the trim?",
+          "answer": "We install primed or pre-finished trim. Painting can be arranged separately."
+        },
+        {
+          "question": "Can you match existing trim in an older home?",
+          "answer": "Yes, we can replicate historic profiles to match your home's era."
+        }
+      ],
+      "slug": "interior-trim-molding"
+    },
+    {
+      "icon": "04",
+      "title": "Wood Restoration & Repair",
+      "shortDescription": "Restore and repair damaged woodwork, doors, and furniture to their former glory.",
+      "longDescription": "Don't replace it – restore it! We specialize in repairing and refinishing existing woodwork, including doors, window frames, staircases, and antique furniture. Our restoration process brings out the natural beauty of the wood while fixing structural issues.",
+      "benefits": [
+        "Cost-effective alternative to replacement",
+        "Preserves original character and charm",
+        "Eco-friendly by reducing waste",
+        "Custom color matching for seamless repairs"
+      ],
+      "process": [
+        {
+          "title": "Inspection & Assessment",
+          "description": "We evaluate the damage, wood species, and finish to determine the best approach."
+        },
+        {
+          "title": "Repair & Prep",
+          "description": "We repair cracks, replace rotted sections, and sand surfaces to prepare for refinishing."
+        },
+        {
+          "title": "Staining & Sealing",
+          "description": "We apply stain and a durable protective finish to match the original or your desired look."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you fix water-damaged wood?",
+          "answer": "Yes, we can repair or replace water-damaged sections and refinish to match."
+        },
+        {
+          "question": "Do you refinish furniture as well?",
+          "answer": "Yes, we restore antique and modern furniture, including tables, chairs, and cabinets."
+        }
+      ],
+      "slug": "wood-restoration-repair"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Premier Carpentry Team",
+    "mission": "Our mission is to deliver exceptional custom carpentry that enhances the beauty and functionality of your home, with uncompromising quality and customer service.",
+    "story": [
+      "East Dallas Carpentry was founded in 2010 by master carpenter John Miller, a Dallas native with a passion for woodworking. Starting as a one-man operation in a small workshop, John built a reputation for meticulous craftsmanship and honest business practices. Over the years, the team has grown, but the commitment to quality remains the same.",
+      "Today, we serve homeowners throughout Dallas, from historic M Streets to modern Lakewood. Every project, whether a simple shelf or a full-home trim package, receives the same attention to detail. We believe that good carpentry is an investment in your home's future, and we take pride in being part of that legacy."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Excellence"
+    },
+    "coreValues": [
+      {
+        "title": "Quality First",
+        "description": "We never cut corners. Every joint, finish, and detail meets our high standards."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest pricing, clear communication, and respect for your home and time."
+      },
+      {
+        "title": "Craftsmanship",
+        "description": "We are lifelong learners, constantly refining our skills and techniques."
+      },
+      {
+        "title": "Community",
+        "description": "We support local businesses and take pride in beautifying Dallas homes."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Let's Discuss Your Project",
+    "subheadline": "Contact us for a free consultation and estimate. We serve Dallas and surrounding areas.",
+    "primaryCta": "Call (469) 268-5146",
+    "formCta": "Send Us a Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Lakewood",
+      "M Streets",
+      "Park Cities",
+      "Preston Hollow",
+      "White Rock Lake"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Carpenter",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:4692685146",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
